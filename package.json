@@ -1,11 +1,11 @@
 {
-	"name": "vscode-edit-csv",
-	"displayName": "Edit CSV",
+	"name": "vscode-csv-table-editor",
+	"displayName": "CSV Table Editor",
 	"description": "extension to edit csv files with a table ui",
-	"version": "0.11.8",
+	"version": "0.0.1",
 	"license": "MIT",
 	"icon": "images/logo.png",
-	"publisher": "janisdd",
+	"publisher": "delemercier",
 	"engines": {
 		"vscode": "^1.70.0"
 	},
@@ -18,10 +18,10 @@
 	"preview": false,
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/janisdd/vscode-edit-csv.git"
+		"url": "https://github.com/delemercier/vscode-csv-table-editor.git"
 	},
 	"bugs": {
-		"url": "https://github.com/janisdd/vscode-edit-csv/issues"
+		"url": "https://github.com/delemercier/vscode-csv-table-editor/issues"
 	},
 	"galleryBanner": {
 		"color": "#687bff",
